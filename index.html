@@ -7,6 +7,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Vazirmatn:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="./pic/BANNER.webp" fetchpriority="high">
+  <link rel="preload" href="./font/BYekan.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="./css/style.css">
   <link rel="stylesheet" href="./css/style-fa.css">
 
@@ -76,19 +78,19 @@
     </div>
     <div class="edit-grid">
       <a href="./html/Product-detail-fa.html?id=set1" class="edit-card">
-        <img src="./pic/SET1.jpg" alt="سویشرت طرح‌دار آبی روشن">
+        <img src="./pic/SET1.webp" alt="سویشرت طرح‌دار آبی روشن" loading="eager" decoding="async">
         <span>سویشرت طرح‌دار آبی روشن</span>
       </a>
       <a href="./html/Product-detail-fa.html?id=set2" class="edit-card">
-        <img src="./pic/set2.jpg" alt="سویشرت طرح‌دار سرمه‌ای">
+        <img src="./pic/set2.webp" alt="سویشرت طرح‌دار سرمه‌ای" loading="eager" decoding="async">
         <span>سویشرت طرح‌دار سرمه‌ای</span>
       </a>
       <a href="./html/product-detail-fa.html?id=set3" class="edit-card">
-        <img src="./pic/set3.jpg" alt="سویشرت مشکی طرح استتار">
+        <img src="./pic/set3.webp" alt="سویشرت مشکی طرح استتار" loading="eager" decoding="async">
         <span>سویشرت مشکی طرح استتار</span>
       </a>
       <a href="./html/Product-detail-fa.html?id=set4" class="edit-card">
-        <img src="./pic/set4.jpg" alt=" هودی اتلتیک طوسی">
+        <img src="./pic/set4.webp" alt=" هودی اتلتیک طوسی" loading="eager" decoding="async">
         <span>هودی اتلتیک طوسی</span>
       </a>
     </div>
@@ -114,7 +116,7 @@
     <div class="best-grid">
       <article class="product">
         <a class="product-link" href="./html/product-detail-fa.html?id=set9">
-          <img src="./pic/set9.jpg" alt="هودی طرح‌دار سرمه‌ای" loading="lazy">
+          <img src="./pic/set9.webp" alt="هودی طرح‌دار سرمه‌ای" loading="lazy" decoding="async">
         </a>
         <div class="product-info">
           <div><h3>هودی طرح‌دار سرمه‌ای</h3><p>۸۹۰ دلار</p></div>
@@ -124,7 +126,7 @@
 
       <article class="product">
         <a class="product-link" href="./html/product-detail-fa.html?id=set10">
-          <img src="./pic/set10.jpg" alt="هودی طرح‌دار سفید" loading="lazy">
+          <img src="./pic/set10.webp" alt="هودی طرح‌دار سفید" loading="lazy" decoding="async">
         </a>
         <div class="product-info">
           <div><h3>هودی طرح‌دار سفید</h3><p>۵۲۰ دلار</p></div>
@@ -134,7 +136,7 @@
 
       <article class="product">
         <a class="product-link" href="./html/Product-detail-fa.html?id=set11">
-          <img src="./pic/set11.jpg" alt="سویشرت یقه‌دار مشکی" loading="lazy">
+          <img src="./pic/set11.webp" alt="سویشرت یقه‌دار مشکی" loading="lazy" decoding="async">
         </a>
         <div class="product-info">
           <div><h3>سویشرت یقه‌دار مشکی</h3><p>۷۶۰ دلار</p></div>
@@ -144,7 +146,7 @@
 
       <article class="product">
         <a class="product-link" href="./html/product-detail-fa.html?id=set12">
-          <img src="./pic/set12.jpg" alt="سویشرت یقه‌دار شرابی" loading="lazy">
+          <img src="./pic/set12.webp" alt="سویشرت یقه‌دار شرابی" loading="lazy" decoding="async">
         </a>
         <div class="product-info">
           <div><h3>سویشرت یقه‌دار شرابی</h3><p>۶۸۰ دلار</p></div>
@@ -154,7 +156,7 @@
 
       <article class="product">
         <a class="product-link" href="./html/product-detail-fa.html?id=set13">
-          <img src="./pic/set13.jpg" alt="سویشرت یقه‌دار طوسی" loading="lazy">
+          <img src="./pic/set13.jpg" alt="سویشرت یقه‌دار طوسی" loading="lazy" decoding="async">
         </a>
         <div class="product-info">
           <div><h3>سویشرت یقه‌دار طوسی</h3><p>۳۲۰ دلار</p></div>
@@ -168,7 +170,7 @@
 
   <!-- PHILOSOPHY -->
   <section class="philosophy" id="philosophy">
-    <img class="philosophy-img" src="./pic/set14.jpg" alt="مارکا با  کت">
+    <img class="philosophy-img" src="./pic/set14.webp" alt="مارکا با  کت" loading="lazy" decoding="async">
     <div class="philosophy-box">
       <div class="philosophy-text">
         <p class="eyebrow dark">داستان ما</p>
@@ -177,7 +179,7 @@
         <a href="./html/story-fa.html" class="link dark">داستان من</a>
       </div>
       <div class="philosophy-arch">
-        <img src="./pic/set15.jpg" alt="مارکا با پیراهن قرمز چهارخونه">
+        <img src="./pic/set15.webp" alt="مارکا با پیراهن قرمز چهارخونه" loading="lazy" decoding="async">
       </div>
     </div>
   </section>
@@ -191,9 +193,9 @@
       <a href="./html/collection-fa.html" class="link">مشاهده بیشتر</a>
     </div>
     <div class="campaign-grid">
-      <img src="./pic/set16.jpg" alt="عکس   سویشرت">
-      <img src="./pic/set17.jpg" alt="عکس   سویشرت">
-      <img src="./pic/set18.jpg" alt="عکس   سویشرت">
+      <img src="./pic/set16.webp" alt="عکس   سویشرت" loading="lazy" decoding="async">
+      <img src="./pic/set17.webp" alt="عکس   سویشرت" loading="lazy" decoding="async">
+      <img src="./pic/set18.webp" alt="عکس   سویشرت" loading="lazy" decoding="async">
     </div>
   </section>
 

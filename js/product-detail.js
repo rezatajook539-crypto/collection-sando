@@ -68,6 +68,9 @@
   const mainImg = document.createElement('img');
   if (images.length) mainImg.src = images[0];
   mainImg.alt = product.name;
+  mainImg.loading = 'eager';
+  mainImg.fetchPriority = 'high';
+  mainImg.decoding = 'async';
   mainWrap.append(mainImg);
   gallery.append(mainWrap);
 
@@ -79,6 +82,8 @@
       b.setAttribute('aria-label', `${i + 1}`);
       const ti = document.createElement('img');
       ti.src = src;
+      ti.loading = 'lazy';
+      ti.decoding = 'async';
       ti.alt = '';
       b.append(ti);
       b.addEventListener('click', () => { mainImg.src = src; });

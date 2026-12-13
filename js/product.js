@@ -5,7 +5,7 @@ window.PRODUCTS = {
  'set1': {
     name: 'Light Blue Graphic Sweatshirt',
     price: 260,
-    images: ['../pic/set1.jpg'],
+    images: ['../pic/SET1.webp'],
     description: 'A light blue crew-neck sweatshirt with a bold front print. Fresh, soft and easy to style.',
     details: [['Material', 'SAMPLE: cotton fleece'], ['Fit', 'Oversized'], ['Care', 'SAMPLE: wash inside out']],
     set: ['Light blue sweatshirt'],
@@ -20,7 +20,7 @@ window.PRODUCTS = {
   'set2': {
     name: 'Navy Graphic Sweatshirt',
     price: 260,
-    images: ['../pic/set2.jpg'],
+    images: ['../pic/set2.webp'],
     description: 'A navy crew-neck sweatshirt with a distressed front print. Simple and casual.',
     details: [['Material', 'SAMPLE: cotton fleece'], ['Fit', 'Oversized'], ['Care', 'SAMPLE: wash inside out']],
     set: ['Navy sweatshirt'],
@@ -35,7 +35,7 @@ window.PRODUCTS = {
   'set3': {
     name: 'Black Camo Print Sweatshirt',
     price: 265,
-    images: ['../pic/set3.jpg'],
+    images: ['../pic/set3.webp'],
     description: 'A black crew-neck sweatshirt with a camo-filled text print on the chest. Bold and street-style.',
     details: [['Material', 'SAMPLE: cotton fleece'], ['Fit', 'Oversized'], ['Care', 'SAMPLE: wash inside out']],
     set: ['Black sweatshirt'],
@@ -50,7 +50,7 @@ window.PRODUCTS = {
   'set4': {
     name: 'Grey Athletic Hoodie',
     price: 290,
-    images: ['../pic/set4.jpg'],
+    images: ['../pic/set4.webp'],
     description: 'A grey hoodie with a college-style athletic print on the front. Warm and relaxed.',
     details: [['Material', 'SAMPLE: cotton fleece'], ['Fit', 'Oversized'], ['Care', 'SAMPLE: wash inside out']],
     set: ['Grey hoodie'],
@@ -65,7 +65,7 @@ window.PRODUCTS = {
   'set5': {
     name: 'Black Athletic Hoodie',
     price: 290,
-    images: ['../pic/set5.jpg'],
+    images: ['../pic/set5.webp'],
     description: 'A black hoodie with a college-style athletic print on the front. A classic everyday layer.',
     details: [['Material', 'SAMPLE: cotton fleece'], ['Fit', 'Oversized'], ['Care', 'SAMPLE: wash inside out']],
     set: ['Black hoodie'],
@@ -80,7 +80,7 @@ window.PRODUCTS = {
   'set6': {
     name: 'Light Blue Athletic Hoodie',
     price: 290,
-    images: ['../pic/set6.jpg'],
+    images: ['../pic/set6.webp'],
     description: 'A light blue hoodie with a college-style athletic print on the front. Soft and cheerful.',
     details: [['Material', 'SAMPLE: cotton fleece'], ['Fit', 'Oversized'], ['Care', 'SAMPLE: wash inside out']],
     set: ['Light blue hoodie'],
@@ -95,7 +95,7 @@ window.PRODUCTS = {
   'set7': {
     name: 'Black & Grey Color-Block Hoodie',
     price: 310,
-    images: ['../pic/set7.jpg'],
+    images: ['../pic/set7.webp'],
     description: 'A hoodie with a black upper half and grey lower half, with a bold white script print on the chest.',
     details: [['Material', 'SAMPLE: cotton fleece'], ['Fit', 'Oversized'], ['Care', 'SAMPLE: wash inside out']],
     set: ['Color-block hoodie'],
@@ -110,7 +110,7 @@ window.PRODUCTS = {
   'set8': {
     name: 'Red & Grey Color-Block Hoodie',
     price: 310,
-    images: ['../pic/set8.jpg'],
+    images: ['../pic/set8.webp'],
     description: 'A hoodie with a red upper half and grey lower half, with a bold white script print on the chest.',
     details: [['Material', 'SAMPLE: cotton fleece'], ['Fit', 'Oversized'], ['Care', 'SAMPLE: wash inside out']],
     set: ['Color-block hoodie'],
@@ -125,7 +125,7 @@ window.PRODUCTS = {
   'set9': {
     name: 'Navy Script Print Hoodie',
     price: 300,
-    images: ['../pic/set9.jpg'],
+    images: ['../pic/set9.webp'],
     description: 'A navy hoodie with a large white and red script print on the front. Striking and warm.',
     details: [['Material', 'SAMPLE: cotton fleece'], ['Fit', 'Oversized'], ['Care', 'SAMPLE: wash inside out']],
     set: ['Navy hoodie'],
@@ -140,7 +140,7 @@ window.PRODUCTS = {
   'set10': {
     name: 'White Script Print Hoodie',
     price: 300,
-    images: ['../pic/set10.jpg'],
+    images: ['../pic/set10.webp'],
     description: 'A white hoodie with a large red and black script print on the front. Clean with a bold accent.',
     details: [['Material', 'SAMPLE: cotton fleece'], ['Fit', 'Oversized'], ['Care', 'SAMPLE: wash inside out']],
     set: ['White hoodie'],
@@ -155,7 +155,7 @@ window.PRODUCTS = {
   'set11': {
     name: 'Black Collared Sweatshirt',
     price: 280,
-    images: ['../pic/set11.jpg'],
+    images: ['../pic/set11.webp'],
     description: 'A black sweatshirt with a white polo-style collar and a small chest logo. Neat and sporty.',
     details: [['Material', 'SAMPLE: cotton fleece'], ['Fit', 'Relaxed'], ['Care', 'SAMPLE: machine wash cold']],
     set: ['Black collared sweatshirt'],
@@ -170,7 +170,7 @@ window.PRODUCTS = {
   'set12': {
     name: 'Burgundy Collared Sweatshirt',
     price: 280,
-    images: ['../pic/set12.jpg'],
+    images: ['../pic/set12.webp'],
     description: 'A burgundy sweatshirt with a white polo-style collar and a small chest logo. Rich and neat.',
     details: [['Material', 'SAMPLE: cotton fleece'], ['Fit', 'Relaxed'], ['Care', 'SAMPLE: machine wash cold']],
     set: ['Burgundy collared sweatshirt'],
@@ -200,7 +200,7 @@ window.PRODUCTS = {
   'set14': {
     name: 'Blue Graphic Hoodie',
     price: 310,
-    images: ['../pic/set14.jpg'],
+    images: ['../pic/set14.webp'],
     description: 'A bright blue hoodie with a bold red graphic print on the chest. Vivid and eye-catching.',
     details: [['Material', 'SAMPLE: cotton fleece'], ['Fit', 'Oversized'], ['Care', 'SAMPLE: wash inside out']],
     set: ['Blue hoodie'],
@@ -215,7 +215,7 @@ window.PRODUCTS = {
   'set15': {
     name: 'Black Graphic Hoodie',
     price: 310,
-    images: ['../pic/set15.jpg'],
+    images: ['../pic/set15.webp'],
     description: 'A black hoodie with a bold red graphic print on the chest. Sharp and street-style.',
     details: [['Material', 'SAMPLE: cotton fleece'], ['Fit', 'Oversized'], ['Care', 'SAMPLE: wash inside out']],
     set: ['Black hoodie'],
@@ -230,7 +230,7 @@ window.PRODUCTS = {
   'set16': {
     name: 'Green Graphic Hoodie',
     price: 310,
-    images: ['../pic/set16.jpg'],
+    images: ['../pic/set16.webp'],
     description: 'A dark green hoodie with a bold graphic print on the chest. Deep, rich colour.',
     details: [['Material', 'SAMPLE: cotton fleece'], ['Fit', 'Oversized'], ['Care', 'SAMPLE: wash inside out']],
     set: ['Green hoodie'],
@@ -245,7 +245,7 @@ window.PRODUCTS = {
   'set17': {
     name: 'Red Hoodie',
     price: 280,
-    images: ['../pic/set17.jpg'],
+    images: ['../pic/set17.webp'],
     description: 'A bright red hoodie with a small chest detail. Warm, bold and simple.',
     details: [['Material', 'SAMPLE: cotton fleece'], ['Fit', 'Oversized'], ['Care', 'SAMPLE: wash inside out']],
     set: ['Red hoodie'],
@@ -260,7 +260,7 @@ window.PRODUCTS = {
   'set18': {
     name: 'Black & White Block Hoodie',
     price: 300,
-    images: ['../pic/set18.jpg'],
+    images: ['../pic/set18.webp'],
     description: 'A black hoodie with a white side panel and a bold white print on the front. Striking contrast.',
     details: [['Material', 'SAMPLE: cotton fleece'], ['Fit', 'Oversized'], ['Care', 'SAMPLE: wash inside out']],
     set: ['Black and white hoodie'],
@@ -275,7 +275,7 @@ window.PRODUCTS = {
   'set19': {
     name: 'Black Red Print Sweatshirt',
     price: 270,
-    images: ['../pic/set19.jpg'],
+    images: ['../pic/set19.webp'],
     description: 'A black crew-neck sweatshirt with a large red and white print across the chest. Bold and warm.',
     details: [['Material', 'SAMPLE: cotton fleece'], ['Fit', 'Oversized'], ['Care', 'SAMPLE: wash inside out']],
     set: ['Black sweatshirt'],
@@ -290,7 +290,7 @@ window.PRODUCTS = {
   'set20': {
     name: 'Red Number Print Sweatshirt',
     price: 270,
-    images: ['../pic/set20.jpg'],
+    images: ['../pic/set20.webp'],
     description: 'A red crew-neck sweatshirt with a bold number print on the chest. Sporty and vivid.',
     details: [['Material', 'SAMPLE: cotton fleece'], ['Fit', 'Oversized'], ['Care', 'SAMPLE: wash inside out']],
     set: ['Red sweatshirt'],
@@ -305,7 +305,7 @@ window.PRODUCTS = {
   'set21': {
     name: 'Navy Number Print Sweatshirt',
     price: 270,
-    images: ['../pic/set21.jpg'],
+    images: ['../pic/set21.webp'],
     description: 'A navy crew-neck sweatshirt with a bold red number print on the chest. Sporty and classic.',
     details: [['Material', 'SAMPLE: cotton fleece'], ['Fit', 'Oversized'], ['Care', 'SAMPLE: wash inside out']],
     set: ['Navy sweatshirt'],
@@ -320,7 +320,7 @@ window.PRODUCTS = {
   'set22': {
     name: 'Black Back Print Sweatshirt',
     price: 275,
-    images: ['../pic/set22.jpg'],
+    images: ['../pic/set22.webp'],
     description: 'A black crew-neck sweatshirt with a large detailed graphic print. Dark, minimal and edgy.',
     details: [['Material', 'SAMPLE: cotton fleece'], ['Fit', 'Oversized'], ['Care', 'SAMPLE: wash inside out']],
     set: ['Black sweatshirt'],
